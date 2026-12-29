@@ -1,0 +1,21 @@
+# Arduino build artifacts
+build/
+*.hex
+*.elf
+*.bin
+*.o
+*.d
+
+# PlatformIO (if used as an alternative to Arduino CLI)
+.pio/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
